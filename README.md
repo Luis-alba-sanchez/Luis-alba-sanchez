@@ -55,7 +55,7 @@ I design and ship AI solutions — from business framing to production — with 
 
 ## 📫 Contact
 
-- 💼 LinkedIn: [your-linkedin](https://www.linkedin.com/in/your-linkedin)
-- 📧 Email: your.email@example.com
+- 💼 LinkedIn: [in/luis-alexandre-alba-sanchez/](https://www.linkedin.com/in/luis-alexandre-alba-sanchez/)
+- 📧 Email: luis.alba.sanchez.pro@gmail.com
 
 💡 Open to full-time opportunities in **Data Science, AI Engineering and GenAI** — Paris or remote.
